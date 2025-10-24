@@ -1,0 +1,16 @@
+<strong></strong> = içine yazılan şeyin önemli olduğunu bildirir. Otomatik olarak bold(kalın)
+yazılır
+
+<em></em> = içine yazılan şeyin cümlede kullanılışına göre cümlenin anlammını değiştiediiğini
+belirtir. Otomatik olarak italic yazar.
+
+<blockquote></blockquote> = uzun alıntılar için kullanılır. İçerisinde <p></p> kullanılır.
+Alıntı bir blok halinde ortada oluşur.
+
+<q></q> = daha kısa alıntılar için kullanılır. <p></p> içinde kullanılır.
+
+**** cite attribute u hem <q> hem de <blockquote> içinde kullanılır. Kullanılma amacı alıntının
+hangi siteden alındığını belirtmektir. cite = "url" şeklinde kullanılır.
+
+<abbr></abbr> = <p><abbr title="Professor">Prof</abbr>
+
